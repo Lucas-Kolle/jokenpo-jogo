@@ -102,7 +102,9 @@ public class Jokenpo {
 
 
         if (jogarOutraVez.equalsIgnoreCase("n")){
+            System.out.println();
             System.out.println("Obrigado Por jogar!!!");
+            System.out.println("------------------------------------------------------");
         }else{
             escolherJogada();
         }
