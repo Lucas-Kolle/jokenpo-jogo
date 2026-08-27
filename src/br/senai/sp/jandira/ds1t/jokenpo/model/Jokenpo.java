@@ -13,12 +13,12 @@ public class Jokenpo {
     public void escolherJogada(){
         Scanner leitor = new Scanner(System.in);
 
-        System.out.println("------------------------------------------------------");
+        System.out.println("--------------------------------------------------------------------------");
         System.out.println("escolha uma opção:");
         System.out.println("(1)Pedra");
         System.out.println("(2)Papel");
         System.out.println("(3)Tesoura");
-        System.out.println("------------------------------------------------------");
+        System.out.println("--------------------------------------------------------------------------");
 
         System.out.print("Digite sua escolha: ");
         jogadaDoUsuarioEmNumeros = leitor.nextInt();
@@ -71,23 +71,23 @@ public class Jokenpo {
     public void decidirGanhador(){
 
         if (jogadaDoUsuarioEmNumeros == 1 && jogadaDoComputadorEmNumeros == 1){
-            System.out.println("* * * E M P A T E ! ! ! * * *");
+            System.out.println("***** EMPATE *****");
         }else if (jogadaDoUsuarioEmNumeros == 1 && jogadaDoComputadorEmNumeros == 2){
-            System.out.println("* * * V O C Ê P E R D E U ! ! ! * * *");
+            System.out.println("***** VOCÊ PERDEU *****");
         }else if (jogadaDoUsuarioEmNumeros == 1 && jogadaDoComputadorEmNumeros == 3){
-            System.out.println("* * * V O C Ê V E N C E U ! ! ! * * *");
+            System.out.println("***** VOCÊ VENCEU *****");
         }else if (jogadaDoUsuarioEmNumeros == 2 && jogadaDoComputadorEmNumeros == 1){
-            System.out.println("* * * V O C Ê V E N C E U ! ! ! * * *");
+            System.out.println("***** VOCÊ VENCEU *****");
         }else if (jogadaDoUsuarioEmNumeros == 2 && jogadaDoComputadorEmNumeros == 2){
-            System.out.println("* * * E M P A T E ! ! ! * * *");
+            System.out.println("***** VOCÊ PERDEU *****");
         }else if (jogadaDoUsuarioEmNumeros == 2 && jogadaDoComputadorEmNumeros == 3){
-            System.out.println("* * * V O C Ê P E R D E U ! ! ! * * *");
+            System.out.println("***** VOCÊ PERDEU *****");
         }else if (jogadaDoUsuarioEmNumeros == 3 && jogadaDoComputadorEmNumeros == 1){
-            System.out.println("* * * V O C Ê P E R D E U ! ! ! * * *");
+            System.out.println("***** VOCÊ PERDEU *****");
         }else if (jogadaDoUsuarioEmNumeros == 3 && jogadaDoComputadorEmNumeros == 2){
-            System.out.println("* * * V O C Ê V E N C E U ! ! ! * * *");
+            System.out.println("***** VOCÊ VENCEU *****");
         }else {
-            System.out.println("* * * E M P A T E ! ! ! * * *");
+            System.out.println("***** VOCÊ PERDEU *****");
         }
 
         jogarNovamente();
@@ -96,7 +96,7 @@ public class Jokenpo {
     public void jogarNovamente(){
         Scanner leitor = new Scanner(System.in);
 
-        System.out.println("----------------------------------------------------------");
+        System.out.println("--------------------------------------------------------------------------");
         System.out.print("Jogar Novamente (S/N)? ");
         jogarOutraVez = leitor.nextLine();
 
@@ -104,7 +104,7 @@ public class Jokenpo {
         if (jogarOutraVez.equalsIgnoreCase("n")){
             System.out.println();
             System.out.println("Obrigado Por jogar!!!");
-            System.out.println("------------------------------------------------------");
+            System.out.println("--------------------------------------------------------------------------");
         }else{
             escolherJogada();
         }
